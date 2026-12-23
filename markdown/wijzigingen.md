@@ -13,7 +13,7 @@ De structuur van de specificatie van klassen en attributen is verbeterd. Hierdoo
 TMLO en TMR bestaan uit één onderdeel: het metagegevensschema.
 Ze voorzien niet in een machineleesbaar schema (XML) en een uitwisselingsprotocol.
 
-In de praktijk hebben archiefinstellingen daar zelf invulling aan gegeven. Dit leidde tot onderlinge verschillen (in wat en hoe er uitgewisseld wordt). MDTO kent meerdere modules, waarvan een deel normerend is en een deel niet. Hiermee is ook de uitwisseling zelf gestandaardiseerd.
+In de praktijk hebben archiefdiensten daar zelf invulling aan gegeven. Dit leidde tot onderlinge verschillen (in wat en hoe er uitgewisseld wordt). MDTO kent meerdere modules, waarvan een deel normerend is en een deel niet. Hiermee is ook de uitwisseling zelf gestandaardiseerd.
 
 Modules van MDTO zijn:
 | Normerend                                                                                            | Niet-normerend                                                                    |
